@@ -1,0 +1,38 @@
+{
+  "mcpServers": {
+    "ln-mcp-csp-test": {
+      "url": "http://localhost:81/CSP_TEST/hs/mcp/rpc",
+      "headers": {
+        "Authorization": "Basic <REPLACE_WITH_YOUR_BASE64_USER:PASSWORD>"
+      }
+    },
+    "1c-syntax-checker-mcp": {
+      "url": "http://localhost:8002/mcp",
+      "connection_id": "1c_lsp_service_001"
+    },
+    "1c-code-checker-mcp": {
+      "url": "http://localhost:8007/mcp",
+      "connection_id": "1c_code_checker_001"
+    },
+    "1c-templates-mcp": {
+      "url": "http://localhost:8004/mcp",
+      "connection_id": "1c_templates_service_001"
+    },
+    "1c-ssl-mcp": {
+      "url": "http://localhost:8008/mcp",
+      "connection_id": "1c_ssl_service_001"
+    },
+    "1c-docs-mcp": {
+      "url": "http://localhost:8003/mcp",
+      "connection_id": "1c_docs_service_001"
+    },
+    "1c-code-metadata-mcp": {
+      "url": "http://localhost:8000/mcp",
+      "connection_id": "1c_metadata_service_001"
+    },
+    "1c-graph-metadata-mcp": {
+      "url": "http://localhost:8006/mcp",
+      "connection_id": "1c_graph_metadata_001"
+    }
+  }
+}

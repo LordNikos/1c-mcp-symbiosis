@@ -1,0 +1,31 @@
+# Secrets / local env
+*.env
+.env
+.dev.env
+*.env.local
+
+# MCP_Distr distribution (commercial, not redistributed — get from vibecoding1c.ru)
+MCP_Distr/
+MCP_1C_Distr/
+servers/
+
+# Local artifacts
+*.log
+*.tmp
+__pycache__/
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Keep examples tracked
+!*.env.example
+!.env.example
+!config.env.example

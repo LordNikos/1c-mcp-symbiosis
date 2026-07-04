@@ -1,0 +1,12 @@
+# WSL2 configuration for MCP_Distr Docker stack.
+# Ceiling 32GB (50% of 64GB RAM) — comfortable headroom for 8 containers + indexing.
+# autoMemoryReclaim=gradual returns idle RAM back to Windows when containers are quiet.
+# Apply: `wsl --shutdown` (restarts WSL2 VM + Docker Desktop), then containers auto-start.
+
+[wsl2]
+memory=32GB
+swap=0
+autoMemoryReclaim=gradual
+
+[experimental]
+sparseVhd=true
